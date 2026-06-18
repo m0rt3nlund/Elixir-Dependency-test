@@ -21,9 +21,14 @@ defmodule ResolvedDepsError.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:speakers, github: "m0rt3nlund/speakers", tag: "v0.1.1"},
-      {:ex_sysinfo, github: "m0rt3nlund/ex_sysinfo"},
-      {:heroicons, github: "tailwindlabs/heroicons", tag: "v2.1.1", sparse: "optimized", app: false, compile: false, depth: 1}
+      {:decimal, github: "ericmj/decimal", tag: "v3.1.1"},
+      {:heroicons,
+       github: "tailwindlabs/heroicons",
+       tag: "v2.1.1",
+       sparse: "optimized",
+       app: false,
+       compile: false,
+       depth: 1}
     ]
   end
 end
